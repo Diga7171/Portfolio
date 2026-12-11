@@ -391,6 +391,19 @@
     border-radius:100px; cursor:pointer;
   }
   .theme-toggle:hover{ border-color:var(--ink); color:var(--ink); }
+
+  /* Additional case studies */
+  .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:1.3rem 0 1.5rem}
+  .fact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem}
+  .fact b{display:block;font-family:'Fraunces',Georgia,serif;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.25;color:var(--ink)}
+  .fact span{display:block;margin-top:.35rem;font-size:.75rem;color:var(--ink-faint)}
+  .what,.lesson{margin-top:1.35rem}
+  .what h4,.lesson h4{font-family:'IBM Plex Mono',monospace;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-faint);margin:0 0 .55rem}
+  .what ul{margin:.4rem 0;padding-left:1.3rem;color:var(--ink-soft)}
+  .what li{margin:.45rem 0}
+  .lesson{padding:1.15rem 1.3rem;background:var(--surface-2);border-radius:var(--radius)}
+  .lesson p{margin:0;color:var(--ink-soft);font-size:.92rem}
+  @media(max-width:600px){.facts{grid-template-columns:1fr}.fact{padding:.8rem}.materials li{flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -418,9 +431,9 @@
   <section class="hero">
     <div class="hero-grid">
       <div>
-        <h1 data-i18n="hero-h1">Продукт доказывается цифрами,<br>не&nbsp;презентацией.</h1>
-        <div class="role" data-i18n="hero-role">Product Manager — портфолио кейсов</div>
-        <p class="tldr" data-i18n="hero-tldr">Junior Product Manager · технический бэкграунд (2 года сисадмин + 1 год техподдержка Яндекс) · ищу продуктовую роль, где важно понимание инфраструктуры и работы с разработкой</p>
+        <h1 data-i18n="hero-h1">Исследую проблему.<br>Проверяю решение.</h1>
+        <div class="role" data-i18n="hero-role">Product Manager · аналитика · стратегия · MVP</div>
+        <p class="tldr" data-i18n="hero-tldr">Junior / Associate Product Manager · технический опыт в IT-инфраструктуре и поддержке · удалённо из Беларуси</p>
         <p class="lede" data-i18n="hero-lede">Десять продуктовых и аналитических проектов в FinTech, Telecom, TravelTech, SaaS, Media и HRTech: от исследований и работы с данными до BRD, прототипов, финансовых моделей и планов MVP. Это учебные и самостоятельные проекты, а не подтверждённые коммерческие запуски.</p>
         <div class="hero-actions">
           <a class="btn primary" href="#cases" data-i18n="hero-btn-cases">Смотреть кейсы</a>
