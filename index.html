@@ -404,6 +404,19 @@
   .lesson{padding:1.15rem 1.3rem;background:var(--surface-2);border-radius:var(--radius)}
   .lesson p{margin:0;color:var(--ink-soft);font-size:.92rem}
   @media(max-width:600px){.facts{grid-template-columns:1fr}.fact{padding:.8rem}.materials li{flex-wrap:wrap}}
+
+/* Featured recruiter-first case links */
+.featured-cases{padding-top:4.1rem;padding-bottom:4rem;border-bottom:1px solid var(--line)}
+.featured-cases h2{margin:.55rem 0 1rem}
+.featured-cases>p{color:var(--ink-soft);max-width:740px}
+.featured-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.featured-card{display:block;padding:1.5rem;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow);text-decoration:none;transition:transform .2s,border-color .2s}
+.featured-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.featured-card h3{margin:.45rem 0;font-size:1.45rem}
+.featured-card p{margin:.6rem 0 1rem;color:var(--ink-soft);font-size:.91rem}
+.featured-link{font-size:.78rem;letter-spacing:.04em;color:var(--teal);font-weight:700}
+@media(max-width:660px){.featured-grid{grid-template-columns:1fr}}
+.case-deep-link{display:inline-block;color:var(--teal);font-size:.82rem;text-decoration:underline;text-underline-offset:3px;margin-top:.7rem}
 </style>
 </head>
 <body>
@@ -463,6 +476,17 @@
     </div>
   </section>
 
+<section id="featured" class="featured-cases" aria-labelledby="featured-heading">
+  <div class="eyebrow" data-i18n="featured-eyebrow">Начните здесь · 4 проекта</div>
+  <h2 id="featured-heading" data-i18n="featured-h2">Ключевые кейсы для работодателя</h2>
+  <p data-i18n="featured-p">Выбрал наиболее показательные работы: стратегия и экономика продукта, аналитика удержания, исследование и требования, приоритизация SaaS. Подробные страницы позволяют оценить мой вклад за пару минут.</p>
+  <div class="featured-grid">
+    <a class="featured-card" href="cases/strazh.html"><span class="eyebrow">FinTech · Strategy</span><h3>01 / «Страж»</h3><p>Антифрод-продукт: 40 источников, MVP, RICE, 36-месячная модель.</p><span class="featured-link" data-i18n="featured-link">Разобрать кейс ↗</span></a>
+    <a class="featured-card" href="cases/beeline.html"><span class="eyebrow">Telecom · Analytics</span><h3>02 / Билайн</h3><p>Когортный анализ 3 271 подключения, churn и гипотезы удержания.</p><span class="featured-link" data-i18n="featured-link">Разобрать кейс ↗</span></a>
+    <a class="featured-card" href="cases/pognali.html"><span class="eyebrow">TravelTech · Discovery</span><h3>03 / «Погнали!»</h3><p>Интеграция гидов: BRD, конкуренты, стратегия монетизации и план MVP.</p><span class="featured-link" data-i18n="featured-link">Разобрать кейс ↗</span></a>
+    <a class="featured-card" href="cases/retailcrm.html"><span class="eyebrow">SaaS · Prioritization</span><h3>04 / RetailCRM</h3><p>North Star, продуктовые метрики и выбор фичи в двух сценариях.</p><span class="featured-link" data-i18n="featured-link">Разобрать кейс ↗</span></a>
+  </div>
+</section>
   <!-- CASES -->
   <section id="cases">
     <div class="section-head">
@@ -492,7 +516,7 @@
           <div class="case-top">
             <div>
               <div class="eyebrow">Travel-tech</div>
-              <h3 data-i18n="c1-h3">«Погнали!» — гиды-экскурсоводы в каталоге</h3>
+              <h3 data-i18n="c1-h3">«Погнали!» — гиды-экскурсоводы в каталоге</h3><a href="cases/pognali.html" class="case-deep-link" target="_self" aria-label="Открыть подробный разбор проекта">Подробный разбор кейса ↗</a>
               <div class="role-line" data-i18n="c1-role">Роль: Product Manager (соло) · Исследование → BRD → прототип и стратегия монетизации</div>
             </div>
             <div class="case-id">01</div>
@@ -558,7 +582,7 @@
           <div class="case-top">
             <div>
               <div class="eyebrow">Telecom</div>
-              <h3 data-i18n="c2-h3">Билайн Бизнес — когортный анализ оттока</h3>
+              <h3 data-i18n="c2-h3">Билайн Бизнес — когортный анализ оттока</h3><a href="cases/beeline.html" class="case-deep-link" target="_self" aria-label="Открыть подробный разбор проекта">Подробный разбор кейса ↗</a>
               <div class="role-line" data-i18n="c2-role">Роль: Product Manager / Analyst · Облачная АТС — анализ удержания клиентов</div>
             </div>
             <div class="case-id">02</div>
@@ -882,7 +906,7 @@
 
         <!-- CASE 07 -->
         <article class="case" id="case-07">
-          <div class="case-top"><div><div class="eyebrow">FinTech · Diploma Project · 2026</div><h3>«Страж» — антифрод-сервис для банков</h3><div class="role-line">Роль: Product Manager · продуктовая концепция и финансовая модель; проект не запускался коммерчески</div></div><div class="case-id">07</div></div>
+          <div class="case-top"><div><div class="eyebrow">FinTech · Diploma Project · 2026</div><h3>«Страж» — антифрод-сервис для банков</h3><a href="cases/strazh.html" class="case-deep-link" target="_self" aria-label="Открыть подробный разбор проекта">Подробный разбор кейса ↗</a><div class="role-line">Роль: Product Manager · продуктовая концепция и финансовая модель; проект не запускался коммерчески</div></div><div class="case-id">07</div></div>
           <div class="tags"><span class="tag industry">FraudTech</span><span class="tag">RICE</span><span class="tag">Unit Economics</span><span class="tag">MVP</span><span class="tag">Market Research</span></div>
           <div class="task-block"><strong>Задача.</strong> Сформировать продуктовую концепцию клиентской защиты от мошенничества для региональных банков: от обоснования рыночной проблемы до прототипа, пилота и модели финансирования.</div>
           <div class="facts"><div class="fact"><b>40</b><span>источников исследования</span></div><div class="fact"><b>14</b><span>оценённых рыночных трендов</span></div><div class="fact"><b>3</b><span>функции в MVP</span></div></div>
@@ -893,7 +917,7 @@
 
         <!-- CASE 08 -->
         <article class="case" id="case-08">
-          <div class="case-top"><div><div class="eyebrow">SaaS · Product Analytics</div><h3>RetailCRM — стратегия развития продукта</h3><div class="role-line">Роль: Product Analyst / Product Manager · открытые данные, без доступа к внутренним метрикам компании</div></div><div class="case-id">08</div></div>
+          <div class="case-top"><div><div class="eyebrow">SaaS · Product Analytics</div><h3>RetailCRM — стратегия развития продукта</h3><a href="cases/retailcrm.html" class="case-deep-link" target="_self" aria-label="Открыть подробный разбор проекта">Подробный разбор кейса ↗</a><div class="role-line">Роль: Product Analyst / Product Manager · открытые данные, без доступа к внутренним метрикам компании</div></div><div class="case-id">08</div></div>
           <div class="tags"><span class="tag industry">B2B SaaS</span><span class="tag">North Star</span><span class="tag">Feature Prioritization</span><span class="tag">Metrics Tree</span></div>
           <div class="task-block"><strong>Задача.</strong> Выделить ключевую ценность продукта, предложить North Star и выбрать приоритетное направление развития на основе открытой документации, отзывов и конкурентов.</div>
           <div class="facts"><div class="fact"><b>4</b><span>продуктовые задачи</span></div><div class="fact"><b>2</b><span>сценария скоринга</span></div><div class="fact"><b>6,15</b><span>балл выбранной фичи в сценарии Б</span></div></div>
@@ -1064,10 +1088,14 @@
       'nav-materials': 'Downloads',
       'nav-about': 'About',
       'nav-resume': 'Resume',
+      'featured-eyebrow': 'Start here · 4 projects',
+      'featured-h2': 'Selected case studies for employers',
+      'featured-p': 'Product strategy and financial modelling, retention analytics, discovery and requirements, and B2B SaaS prioritization. Each full case can be reviewed in a couple of minutes.',
+      'featured-link': 'Read case study ↗',
       'nav-contact': 'Contact',
-      'hero-h1': 'Product is proven by numbers,<br>not a&nbsp;slide deck.',
-      'hero-role': 'Product Manager — case study portfolio',
-      'hero-tldr': 'Junior Product Manager · technical background (2 years sysadmin + 1 year Yandex tech support) · looking for a product role where understanding infrastructure and engineering matters',
+      'hero-h1': 'Research the problem.<br>Validate the solution.',
+      'hero-role': 'Product Manager · Analytics · Strategy · MVP',
+      'hero-tldr': 'Junior / Associate Product Manager · technical experience in IT infrastructure and support · remote from Belarus',
       'hero-lede': 'Ten product and analytics case studies across FinTech, SaaS, Telecom, TravelTech, Media and HRTech: research, product requirements, MVP design, retention analysis and financial modelling. These are training and independent projects, not claims of commercial launches.',
       'legacy-hero-lede': 'Six product cases taken all the way through in travel, HR, media, proptech and telecom: from market and audience research — through BRDs, CustDev and product decisions — to a prototype, metrics and an external defense of each solution.',
       'hero-btn-cases': 'View cases',
@@ -1077,7 +1105,7 @@
       'chip-mvp': 'MVP strategy',
       'chip-unit': 'Unit economics',
       'chip-ai': 'AI tools',
-      'stat1-l': 'completed cases',
+      'stat1-l': 'project cases',
       'stat2-l': 'industries: FinTech, SaaS, Telecom, TravelTech and more',
       'stat3-l': 'year the portfolio was built',
       'cases-eyebrow': 'Cases · 01–10',
@@ -1239,16 +1267,16 @@
 
       'dl-eyebrow': 'Full documents',
       'dl-h2': 'Download the full portfolio',
-      'dl-p': 'The short version — five cases, one page each. The full version — with appendices: research packages, BRDs and presentations in their original form. Plus a resume as a single file.',
-      'dl1-name': 'Short version',
-      'dl1-desc': '5 cases, one page each — task, solution, metrics, expert feedback.',
+      'dl-p': 'Archived PDF collections cover part of the work. All ten current case descriptions are available on this website; the updated resume has its own page.',
+      'dl1-name': 'Earlier case collection (archive)',
+      'dl1-desc': 'Earlier PDF collection. For all ten updated projects, please use this website.',
       'dl1-meta': '8 pp. · ~0.2 MB · download',
-      'dl2-name': 'Full version with appendices',
+      'dl2-name': 'Archive with supporting documents',
       'dl2-desc': 'Cases + source materials: research, BRDs, presentations in full detail.',
       'dl2-meta': '82 pp. · ~4.2 MB · download',
       'dl3-name': 'Resume',
       'dl3-desc': 'Experience, skills and contacts in one document — for sending out and for ATS.',
-      'dl3-meta': '2 pp. · ~0.1 MB · download',
+      'dl3-meta': 'Updated web resume · open',
 
       'about-eyebrow': 'About me',
       'about-h2': 'How each case is built',
